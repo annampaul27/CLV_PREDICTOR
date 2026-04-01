@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+lifetimes   # (if you used BG/NBD or CLV library)
+xgboost
+lightgbm
+imbalanced-learn
+plotly
+kaleido
+openpyxl
