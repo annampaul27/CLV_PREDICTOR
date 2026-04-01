@@ -91,7 +91,7 @@ This app can be deployed easily using **Streamlit Cloud**:
 1. Push project to GitHub
 2. Connect repository on Streamlit Cloud
 3. Deploy using `app.py`
-
+DEPLOYED ON : https://clvpredictor-a3zctnjmftwssst2htkv9e.streamlit.app/
 ---
 
 ## 💡 Use Cases
